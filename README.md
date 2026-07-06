@@ -9,6 +9,7 @@ The repository is organized into the following main directories:
 - **`Agatti/`**: Loaders and firmwares for Agatti SoCs (QCM2290, QCS2290, QRB2210).
 - **`Kodiak/`**: Loaders and firmwares for Kodiak SoCs (SC7280, SM7325, QCM5430, QCM6490, QCS5430, QCS6490).
 - **`Lemans/`**: Loaders and firmwares for Lemans SoCs (SA8775P, QCS9100, QCS9075).
+- **`Makena/`**: Loaders and firmwares for Makena SoCs (SC8280XP, SC8280XP-AB, SA8540P, SA8295P).
 
 ## ⚠️ Disclaimer
 
